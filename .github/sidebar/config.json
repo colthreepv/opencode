@@ -1,6 +1,6 @@
 {
   "upstream": "anomalyco/opencode",
-  "baseTag": "v2.4.1",
+  "baseTag": "v2.4.4",
   "branch": "sidebar-pro",
   "mention": "colthreepv"
 }

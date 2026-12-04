@@ -59,7 +59,7 @@ current history and opens it without sending a prompt.
 ## Branch and builds
 
 [`sidebar-pro`](https://github.com/colthreepv/opencode/tree/sidebar-pro) is this fork's default branch,
-currently based on upstream **v2.4.1**. Accepted stable V2 releases are merged or rebased after compatibility review.
+currently based on upstream **v2.4.4**. Accepted stable V2 releases are merged or rebased after compatibility review.
 Official OpenCode downloads do **not** include this sidebar.
 
 Download the [latest Windows release](https://github.com/colthreepv/opencode/releases/latest) and read the
